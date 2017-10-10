@@ -6,7 +6,8 @@ Welcome to the MyWebCollection wiki!
 
 ##航空知识 
 
-各种规范  http://everyspec.com/
+各种规范                                 http://everyspec.com/
 
-Reference for aviation safety knowledge
-https://www.skybrary.aero/index.php/Main_Page
+The International System Safety Society http://www.system-safety.org/links/
+Code of Federal Regulations. Part 33    https://www.ecfr.gov/cgi-bin/ECFR?page=browse
+Reference for aviation safety knowledge https://www.skybrary.aero/index.php/Main_Page
